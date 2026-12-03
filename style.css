@@ -1,0 +1,263 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+header {
+    background: #14243d;
+    color: white;
+    padding: 25px 20px;
+}
+
+.header-content {
+    max-width: 1100px;
+    margin: auto;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+header p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+    min-height: 70vh;
+}
+
+h2 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 8px #00000008;
+}
+
+.stat-card p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.stat-card h2 {
+    font-size: 30px;
+    margin: 5px 0 0;
+}
+
+#overallAttendance {
+    color: #2563eb;
+}
+
+#shortageCount {
+    color: #dc2626;
+}
+
+.form-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    border: 1px solid #e2e8f0;
+}
+
+.form-fields {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 15px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input {
+    padding: 12px;
+    width: 100%;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2563eb;
+}
+
+button {
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    background: #2563eb;
+    margin-top: 12px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.subject-card {
+    background: white;
+    padding: 22px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+}
+
+.subject-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.subject-header h3 {
+    overflow-wrap: anywhere;
+}
+
+.percentage {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.progress-bar {
+    background: #e2e8f0;
+    height: 10px;
+    border-radius: 10px;
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    border-radius: 10px;
+    transition: width 0.3s;
+}
+
+.safe {
+    color: #16a34a;
+}
+
+.shortage {
+    color: #dc2626;
+}
+
+.safe-bg {
+    background: #16a34a;
+}
+
+.shortage-bg {
+    background: #dc2626;
+}
+
+.attendance-info {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.advice {
+    margin-top: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.present-btn {
+    background: #16a34a;
+}
+
+.absent-btn {
+    background: #dc2626;
+}
+
+.edit-btn {
+    background: #d97706;
+}
+
+.delete-btn {
+    background: #475569;
+}
+
+#cancelButton {
+    background: #64748b;
+}
+
+.empty-message {
+    text-align: center;
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    color: #64748b;
+}
+
+footer {
+    text-align: center;
+    background: #14243d;
+    color: #cbd5e1;
+    padding: 22px;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .form-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        padding: 0 12px;
+    }
+
+    .subject-card {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}

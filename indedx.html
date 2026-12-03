@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AttendTrack | Attendance Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>AttendTrack</h1>
+            <p>Smart Student Attendance Management System</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <h2>Attendance Overview</h2>
+
+        <div class="dashboard">
+            <div class="stat-card">
+                <p>Total Subjects</p>
+                <h2 id="subjectCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Overall Attendance</p>
+                <h2 id="overallAttendance">0%</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Below 75%</p>
+                <h2 id="shortageCount">0</h2>
+            </div>
+        </div>
+
+        <section class="form-card">
+            <h2 id="formTitle">Add New Subject</h2>
+
+            <form id="subjectForm">
+                <div class="form-fields">
+
+                    <div class="input-group">
+                        <label for="subjectName">Subject Name</label>
+                        <input type="text" id="subjectName"
+                               placeholder="e.g. Operating Systems" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="totalClasses">Total Classes</label>
+                        <input type="number" id="totalClasses"
+                               min="0" step="1" placeholder="20" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="attendedClasses">Attended Classes</label>
+                        <input type="number" id="attendedClasses"
+                               min="0" step="1" placeholder="15" required>
+                    </div>
+
+                </div>
+
+                <button type="submit" id="submitButton">
+                    Add Subject
+                </button>
+
+                <button type="button" id="cancelButton" hidden>
+                    Cancel
+                </button>
+            </form>
+        </section>
+
+        <h2>My Subjects</h2>
+
+        <div id="subjectList"></div>
+
+    </main>
+
+    <footer>
+        <p>AttendTrack &copy; 2026</p>
+        <p>Developed by Rayan Mushtaq | B.Tech CSE</p>
+        <p>Central University of Kashmir</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
