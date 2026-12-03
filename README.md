@@ -8,6 +8,10 @@ designed to help university students monitor their
 academic attendance and maintain the minimum 75%
 attendance requirement.
 
+## Project Preview
+
+![AttendTrack Dashboard](screenshot.png)
+
 ## Features
 
 - Add, edit and delete subjects.
